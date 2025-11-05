@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Add Task{% endblock %}
+
+{% block content %}
+    <h2>Add Task</h2>
+
+    <div>
+        <form method="post">
+            <input type="text" name="task" placeholder="Task" /> 
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+{% endblock %}

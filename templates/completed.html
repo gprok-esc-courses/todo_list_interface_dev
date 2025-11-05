@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Completed Tasks{% endblock %}
+
+{% block content %}
+    <h2>Completed Tasks</h2>
+
+    <div>
+        {% for task in completed_tasks %}
+            <p>{{ task['task'] }} <a href="/undo/task/{{ task['id'] }}"><button>Undo</button></a></p>
+        {% endfor %}
+    </div>
+{% endblock %}
